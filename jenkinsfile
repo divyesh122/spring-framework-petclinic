@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('collecting code from Github') {
+        stage('Collecting code from Github') {
             steps {
                 git branch: 'main', url: 'https://github.com/divyesh122/spring-framework-petclinic.git'
             }
